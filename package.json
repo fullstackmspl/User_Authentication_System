@@ -4,10 +4,10 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "start": "webpack-dev-server",
-    "dev": "webpack serve",
-    "build": "webpack",
-    "build-with-errors": "webpack --stats-error-details",
+    "start": "node init && webpack-dev-server",
+    "dev": "node init && webpack serve",
+    "build": "node init && webpack",
+    "build-with-errors": "node init && webpack --stats-error-details",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "author": "",
